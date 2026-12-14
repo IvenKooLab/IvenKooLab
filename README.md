@@ -36,7 +36,7 @@ She started out as the tool icon for [comfy-agent](https://github.com/IvenKooLab
 
 **🧠 Second brain / RAG**
 
-- [loci](https://github.com/IvenKooLab/loci) ![stars](https://img.shields.io/github/stars/IvenKooLab/loci?style=flat-square) — shared memory for AI coding tools: hybrid search, cited Q&A with claim-by-claim verification, harness memory discovery, knowledge graph + OCR loaders, and a built-in Web console. Local index, MCP + HTTP · [v0.10.0](https://github.com/IvenKooLab/loci/releases/tag/v0.10.0)
+- [loci](https://github.com/IvenKooLab/loci) ![stars](https://img.shields.io/github/stars/IvenKooLab/loci?style=flat-square) — shared memory for AI coding tools: one local index that every MCP host on the machine shares, hybrid search, cited Q&A with claim-by-claim verification, harness memory discovery, knowledge graph + OCR loaders, and a built-in Web console. Python package (MCP + HTTP) and a native Rust build with its own console and desktop app · [v0.10.3](https://github.com/IvenKooLab/loci/releases/tag/v0.10.3)
 - [loci-dsh](https://github.com/IvenKooLab/loci-dsh) — loci as a sidebar tab in the DeepSeek Harness (dsh) web UI
 
 **🎮 Local AI infrastructure**
