@@ -8,18 +8,18 @@
 
 ## 🐾 Meet Comi · Our first original character
 
-**Comi** (可米) is IvenKooLab's first original character — a little 3D plush companion with cyan headphones and a clapperboard, made to keep you company through work and little breaks.
+**Comi** is IvenKooLab’s first original character, a little 3D plush companion in cyan headphones. She hops across your desktop, claps her movie slate, and nudges you when a connected coding agent needs your approval.
 
-She started out as the tool icon for [comfy-agent](https://github.com/IvenKooLab/comfy-agent), a ComfyUI desktop workbench — the "Com" in her name comes from there. Later she grew actions and a temper, and moved onto the desktop.
+Comi started as the icon for [comfy-agent](https://github.com/IvenKooLab/comfy-agent), our ComfyUI workbench. That’s where the “Com” in her name comes from. These days she has her own desktop app for macOS and Windows.
 
 <p align="center">
   <a href="https://github.com/IvenKooLab/desktop-pet">
     <img src="https://raw.githubusercontent.com/IvenKooLab/desktop-pet/main/docs/previews/profile-reactions.gif" width="200" alt="Comi, our first original character, waving, bouncing and clapping her board" />
   </a>
   <br />
-  <em>Our first character, brought to life on the desktop.</em>
+  <em>Give her a toss and see where she lands.</em>
   <br />
-  <a href="https://github.com/IvenKooLab/desktop-pet">Meet Comi → macOS / Windows</a>
+  <a href="https://ivenkoolab.github.io/desktop-pet/?lang=en">Play with Comi in your browser</a> · <a href="https://github.com/IvenKooLab/desktop-pet/releases/latest">Download for macOS or Windows</a>
 </p>
 
 ## 🏆 Open source
@@ -48,7 +48,7 @@ She started out as the tool icon for [comfy-agent](https://github.com/IvenKooLab
 
 **🎨 For fun**
 
-- [desktop-pet](https://github.com/IvenKooLab/desktop-pet) ![stars](https://img.shields.io/github/stars/IvenKooLab/desktop-pet?style=flat-square)— **Comi** (可米), an independent 3D plush desktop companion for macOS and Windows, grown from the comfy-agent tool icon: animated roaming, fling physics, little breaks, native notifications and a local control API, with optional local coding-agent status cards for ZCode and DSH. Active Codex desktop sessions are not currently supported
+- [desktop-pet](https://github.com/IvenKooLab/desktop-pet) ![stars](https://img.shields.io/github/stars/IvenKooLab/desktop-pet?style=flat-square) — **Comi Pet** pairs a playful desktop companion with a focus timer, break reminders, and optional task alerts from DeepSeek Harness and ZCode. Runs locally on macOS and Windows without an account or API key.
 
 ## 🛠 Daily drivers
 
